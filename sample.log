@@ -1,0 +1,15 @@
+2026-01-15 08:23:11 INFO  Server started successfully
+2026-01-15 08:24:05 INFO  User 'admin' logged in
+2026-01-15 08:31:42 WARNING Disk usage above 80%
+2026-01-15 09:02:17 ERROR Failed to connect to database
+2026-01-15 09:02:18 ERROR Retrying connection... attempt 1
+2026-01-15 09:02:20 ERROR Retrying connection... attempt 2
+2026-01-15 09:05:33 INFO  Database connection restored
+2026-01-15 09:11:04 WARNING Memory usage above 70%
+2026-01-15 10:14:22 INFO  Backup completed
+2026-01-15 10:45:59 ERROR Disk write failed on /var/logs
+2026-01-15 11:03:17 INFO  User 'senali' logged in
+2026-01-15 11:44:01 WARNING CPU spike detected
+2026-01-15 12:00:00 INFO  Scheduled maintenance started
+2026-01-15 12:45:33 ERROR Service timeout on port 8080
+2026-01-15 13:02:11 INFO  Maintenance completed
